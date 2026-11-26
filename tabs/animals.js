@@ -132,7 +132,7 @@ ALT.tabs.animals = (function(){
     "guinea pig": "Guinea pigs were domesticated in the Andes thousands of years ago, for food.",
     "glass frog": "Males guard the eggs on leaves over streams; the tadpoles drop into the water.",
     "rain frog": "It skips the tadpole stage: tiny froglets hatch straight from the eggs.",
-    "tarantula": "When bothered it flicks off irritating hairs from its abdomen.",
+    "tarantula": "When bothered it flicks off irritating hairs from its abdomen. B\u00e1rbara says: hold it for her. Or don't. Photos either way.",
     "kinkajou": "A relative of raccoons that licks nectar and fruit with a very long tongue.",
     "stick insect": "Some species can reproduce without any males.",
     "owls": "Owls can't move their eyes, so they turn their heads up to about 270 degrees.",
